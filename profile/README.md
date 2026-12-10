@@ -34,6 +34,7 @@ A series of hands-on demos built around pairs (or small swarms) of **Seeed XIAO 
 | Lab | What it does | Hardware | Live |
 |---|---|---|---|
 | [**intro-emf-lab**](https://github.com/interactive-hardware-interfacing/intro-emf-lab) | Fourteen interactive field simulators for an introductory electromagnetism course: Coulomb superposition, Gauss's law, boundary conditions and dielectrics, capacitance, conduction, transmission lines, Biot–Savart, inductors, and 2-D FDTD. Plain ES modules, heavy solvers in a web worker, every result reproducible from the page URL. | None | [▶ Open](https://interactive-hardware-interfacing.github.io/intro-emf-lab/) |
+| [**signal-modulation-lab**](https://github.com/interactive-hardware-interfacing/signal-modulation-lab) | Signals and modulation for a communications course, in ten tabs: AM, FM and PM; demodulation in noise; a typed message through constellations from BPSK to 256-QAM with bit-error-rate curves; GFSK (nRF24L01, Bluetooth LE, GMSK); OFDM with a cyclic prefix and channel equalization; DSSS and LoRa spread spectrum; sampling, time and frequency, and the FFT. Plain ES modules, every view reproducible from the page URL. *In testing.* | None | [▶ Open](https://interactive-hardware-interfacing.github.io/signal-modulation-lab/) |
 
 ### Site
 
